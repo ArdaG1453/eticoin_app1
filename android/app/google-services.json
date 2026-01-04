@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1017300363906",
+    "project_id": "eticoin-89f58",
+    "storage_bucket": "eticoin-89f58.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1017300363906:android:443b014318d8017769229b",
+        "android_client_info": {
+          "package_name": "com.example.eticoin_app1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdogIlJ1n52XGTqwvQ5ICOiWjwpsd5has"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
