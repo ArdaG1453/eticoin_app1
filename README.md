@@ -4,7 +4,9 @@ A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project is a starting
+<img width="1080" height="2400" alt="Screenshot_1767481939" src="https://github.com/user-attachments/assets/8f082490-ad7f-45b2-8f65-f5047995a555" />
+ point for a Flutter application.
 
 A few resources to get you started if this is your first Flutter project:
 
